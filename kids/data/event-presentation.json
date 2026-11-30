@@ -1,274 +1,176 @@
 {
   "periodStart": "2026-11-27",
   "periodEnd": "2026-12-04",
-  "lastReviewedAt": "2026-11-27",
+  "lastReviewedAt": "2026-12-01",
   "items": {
-    "https://whatson.cityofsydney.nsw.gov.au/events/glebe-christmas-fair": {
-      "kind": "festival",
-      "dateZh": "11月28日",
-      "dateEn": "28 NOV",
-      "dates": [
-        "2026-11-28"
-      ],
-      "dateReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.cityofsydney.nsw.gov.au/events/glebe-christmas-fair",
-        "evidence": "27Nov fresh exact CitySydney GlebeFair:28Nov2026 noon-20/free,streetsectionStJohns-Parramatta,parade14cornerStJohns->MinogueReserve,SantaPhotos15-20/$5donation,hatcraftdonation,quietspace/access toilets. No currentcancellation on programme. BOM27Nov weekendstormforecast motivatesvisiblecheckadvice;do notpromiseasleighrideforvisitors orcopyspurious20:25slotbeyondpublishedend."
-      },
-      "introZh": "和孩子逛节日市集，听音乐、看街头表演、玩创意活动，再跟着Santa巡游。",
-      "introEn": "Browse festive stalls, music, street performances and creative activities together, then follow Santa’s neighbourhood parade.",
-      "noteZh": "Santa巡游14:00从Glebe Point Road与St Johns Road交界出发，前往Minogue Reserve。周末有雷雨风险，出门前查官方公告。",
-      "noteEn": "Santa’s parade leaves Glebe Point Road at St Johns Road at 2pm for Minogue Reserve. Weekend storms may affect plans: check official updates before leaving.",
-      "timeShortZh": "周六 12:00–20:00",
-      "timeShortEn": "Sat noon–8pm",
-      "showFullTime": true,
-      "referenceZh": "City of Sydney",
-      "referenceEn": "City of Sydney",
-      "copyReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.cityofsydney.nsw.gov.au/events/glebe-christmas-fair",
-        "evidence": "27Nov fresh exact CitySydney GlebeFair:28Nov2026 noon-20/free,streetsectionStJohns-Parramatta,parade14cornerStJohns->MinogueReserve,SantaPhotos15-20/$5donation,hatcraftdonation,quietspace/access toilets. No currentcancellation on programme. BOM27Nov weekendstormforecast motivatesvisiblecheckadvice;do notpromiseasleighrideforvisitors orcopyspurious20:25slotbeyondpublishedend."
-      },
-      "noteEmphasis": {
-        "zh": [
-          "14:00从Glebe Point Road与St Johns Road交界出发"
-        ],
-        "en": [
-          "leaves Glebe Point Road at St Johns Road at 2pm"
-        ]
-      }
-    },
-    "https://www.blacktown.nsw.gov.au/Events-and-activities/Blacktown-City-Christmas-Carols": {
-      "kind": "festival",
-      "dateZh": "11月28日",
-      "dateEn": "28 NOV",
-      "dates": [
-        "2026-11-28"
-      ],
-      "dateReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://www.blacktown.nsw.gov.au/Events-and-activities/Blacktown-City-Christmas-Carols",
-        "evidence": "27Nov exactcouncilnormalbrowser resolvedweb403;28Nov17-21/ShowgroundRichmondRd/Free/Santaphotos/activities/reindeer. ExpandedactualStageProgram showsDorothy19:30-20,fireworks20:45;searchNSWGov26Novwrongdateignored. No cancellationoncurrentpage;weatherrecheckvisiblebecauseBOMstormrisk. No reservation/sold-out state stated."
-      },
-      "introZh": "和孩子听Dorothy与朋友们表演、唱圣诞歌，看看驯鹿，再一起等夜空中的烟花。",
-      "introEn": "Sing carols with the kids, watch Dorothy and friends, meet a reindeer and share the evening fireworks.",
-      "noteZh": "Dorothy演出19:30–20:00，烟花20:45；请按孩子体力安排晚场。周末有雷雨风险，出发前确认活动及烟花是否照常。",
-      "noteEn": "Dorothy performs 7:30–8pm; fireworks are at 8:45pm. Plan for a late evening and recheck event and fireworks notices because weekend storms are forecast.",
-      "timeShortZh": "周六 17:00–21:00",
-      "timeShortEn": "Sat 5–9pm",
-      "showFullTime": true,
-      "referenceZh": "Blacktown City Council",
-      "referenceEn": "Blacktown City Council",
-      "copyReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://www.blacktown.nsw.gov.au/Events-and-activities/Blacktown-City-Christmas-Carols",
-        "evidence": "27Nov exactcouncilnormalbrowser resolvedweb403;28Nov17-21/ShowgroundRichmondRd/Free/Santaphotos/activities/reindeer. ExpandedactualStageProgram showsDorothy19:30-20,fireworks20:45;searchNSWGov26Novwrongdateignored. No cancellationoncurrentpage;weatherrecheckvisiblebecauseBOMstormrisk. No reservation/sold-out state stated."
-      }
-    },
-    "https://www.northsydney.nsw.gov.au/homepage/247/north-sydney-streets-kirribilli": {
-      "kind": "festival",
-      "dateZh": "11月28日",
-      "dateEn": "28 NOV",
-      "dates": [
-        "2026-11-28"
-      ],
-      "dateReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://www.northsydney.nsw.gov.au/homepage/247/north-sydney-streets-kirribilli",
-        "evidence": "27Nov exactNorthSydney dedicatedKirribillipage andCitySydneydetail read:28Nov09-15/free/noTickets/50thmarketbirthday,4streetsincludingEnnis. Explicittrackworkreplacementbuses,closures05-19/limitedparking;accessibletoilets/dropoffconfirmed,quietspaceinfopendingnotguaranteed. No currentcancellation;BOMweekendstormcheckretained."
-      },
-      "introZh": "在封街后的村落逛市集、听音乐、看街头表演，和孩子一起庆祝社区市集五十岁生日。",
-      "introEn": "Browse market stalls, music and street performances together as the harbourside village celebrates its market’s fiftieth birthday.",
-      "noteZh": "周六铁路施工，Milsons Point以接驳巴士代替列车，也可搭渡轮。封街05:00–19:00、停车有限；雷雨预报下出发前再查公告。",
-      "noteEn": "Trackwork replaces Milsons Point trains with buses on Saturday; ferries are another option. Streets close 5am–7pm with limited parking. Check updates given the storm forecast.",
-      "timeShortZh": "周六 09:00–15:00",
-      "timeShortEn": "Sat 9am–3pm",
-      "showFullTime": true,
-      "referenceZh": "North Sydney Council",
-      "referenceEn": "North Sydney Council",
-      "copyReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://www.northsydney.nsw.gov.au/homepage/247/north-sydney-streets-kirribilli",
-        "evidence": "27Nov exactNorthSydney dedicatedKirribillipage andCitySydneydetail read:28Nov09-15/free/noTickets/50thmarketbirthday,4streetsincludingEnnis. Explicittrackworkreplacementbuses,closures05-19/limitedparking;accessibletoilets/dropoffconfirmed,quietspaceinfopendingnotguaranteed. No currentcancellation;BOMweekendstormcheckretained."
-      },
-      "noteEmphasis": {
-        "zh": [
-          "Milsons Point以接驳巴士代替列车"
-        ],
-        "en": [
-          "replaces Milsons Point trains with buses"
-        ]
-      }
-    },
-    "https://whatson.cityofsydney.nsw.gov.au/events/southeast-aboriginal-arts-market": {
+    "https://www.krg.nsw.gov.au/Things-to-do/Whats-on/Turramurra-High-School-Twilight-Christmas-Market": {
       "kind": "event",
-      "dateZh": "11月28–29日",
-      "dateEn": "28–29 NOV",
+      "dateZh": "12月3日",
+      "dateEn": "3 DEC",
       "dates": [
-        "2026-11-28",
-        "2026-11-29"
+        "2026-12-03"
       ],
       "dateReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.cityofsydney.nsw.gov.au/events/southeast-aboriginal-arts-market",
-        "evidence": "27Nov exactCitySydneySOUTHEAST read28Nov09-17/29Nov10-14,245WilsonEveleigh,Free,28independentAboriginalartists/collectives,ceramics/weaving/carving;Carriageworks13Oct2026summerannouncementcorroborates28-29Nov. No workshop/handlingpromises orticketprerequisite/cancellationstated. DistinctfromFarmerMarketorpaidHockney."
+        "checkedAt": "2026-12-01",
+        "url": "https://www.krg.nsw.gov.au/Things-to-do/Whats-on/Turramurra-High-School-Twilight-Christmas-Market",
+        "evidence": "1Dec exactKu-ring-gai normalbrowser:3Dec2026 17:30-20:30/104MaxwellSchoolHall/Free/allcommunitywelcome/handmadegifts/food/outdoorentertainment. ActualP&Ctwilightmarkets.ths.community2026agreesdatehours/artisans/food. Notdrop-offschoolprogramme;noentrybookingprerequisite orcancellationstated. BOM30Novforecast3Dechot/possiblestorm,recheckvisible."
       },
-      "introZh": "和原住民艺术家聊作品，近看陶艺与编织，和孩子认识手工作品背后的创作故事。",
-      "introEn": "Meet Aboriginal artists, explore ceramics and weaving together, and hear the stories behind their handmade work.",
-      "noteZh": "周日14:00结束，比周六早；这是艺术品市集，不保证有儿童动手工作坊。",
-      "noteEn": "Sunday closes at 2pm, earlier than Saturday. This is an art market, not a guaranteed children’s workshop.",
-      "timeShortZh": "周六09:00–17:00 · 周日10:00–14:00",
-      "timeShortEn": "Sat 9am–5pm · Sun 10am–2pm",
-      "showFullTime": true,
-      "referenceZh": "Carriageworks · City of Sydney",
-      "referenceEn": "Carriageworks · City of Sydney",
-      "copyReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.cityofsydney.nsw.gov.au/events/southeast-aboriginal-arts-market",
-        "evidence": "27Nov exactCitySydneySOUTHEAST read28Nov09-17/29Nov10-14,245WilsonEveleigh,Free,28independentAboriginalartists/collectives,ceramics/weaving/carving;Carriageworks13Oct2026summerannouncementcorroborates28-29Nov. No workshop/handlingpromises orticketprerequisite/cancellationstated. DistinctfromFarmerMarketorpaidHockney."
-      }
-    },
-    "https://whatson.cityofsydney.nsw.gov.au/events/double-bay-christmas-festival": {
-      "kind": "festival",
-      "dateZh": "11月28日",
-      "dateEn": "28 NOV",
-      "dates": [
-        "2026-11-28"
-      ],
-      "dateReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.cityofsydney.nsw.gov.au/events/double-bay-christmas-festival",
-        "evidence": "27Nov exactCitySydneyDoubleBay andactualdoublebaychristmasfair.com2026read28Novnoon-21/SteynePark2William/freeentry. Marketfoodnoon-18/musicfireworksuntil21;no distinctfireworktimeinvented. Rides/purchasesnotpromisedfree. No currentcancellationonbothofficialpages;BOMstormwarningcheckvisible."
-      },
-      "introZh": "在海港边挑手作礼物、尝街头美食，再和孩子听圣诞歌曲、看夜空中的烟花。",
-      "introEn": "Browse gifts and street food beside the harbour, then share Christmas songs and an evening fireworks finale together.",
-      "noteZh": "市集18:00收摊，音乐与烟花节目延续至21:00，官网未给出烟花单独时刻。周末有雷雨风险，请临行再确认。",
-      "noteEn": "Market stalls close at 6pm; music and fireworks continue until 9pm, with no separate fireworks time confirmed. Recheck before leaving because weekend storms are forecast.",
-      "timeShortZh": "周六12:00–21:00 · 市集至18:00",
-      "timeShortEn": "Sat noon–9pm · Market until 6pm",
-      "showFullTime": true,
-      "referenceZh": "Cambridge Markets · City of Sydney",
-      "referenceEn": "Cambridge Markets · City of Sydney",
-      "copyReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.cityofsydney.nsw.gov.au/events/double-bay-christmas-festival",
-        "evidence": "27Nov exactCitySydneyDoubleBay andactualdoublebaychristmasfair.com2026read28Novnoon-21/SteynePark2William/freeentry. Marketfoodnoon-18/musicfireworksuntil21;no distinctfireworktimeinvented. Rides/purchasesnotpromisedfree. No currentcancellationonbothofficialpages;BOMstormwarningcheckvisible."
-      }
-    },
-    "https://whatson.cityofsydney.nsw.gov.au/events/rosebery-christmas-concert": {
-      "kind": "festival",
-      "dateZh": "11月29日",
-      "dateEn": "29 NOV",
-      "dates": [
-        "2026-11-29"
-      ],
-      "dateReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.cityofsydney.nsw.gov.au/events/rosebery-christmas-concert",
-        "evidence": "27Nov exactCitySydneyRosebery read29Nov17:30-20:30/Turruwul115Rothschild/free,circusdropzone/craft/tabletennis/Jenga,photos$5donation/facepaintdonation,quietspace/livecaptions/access toilets,crowd/picnicadvice. No cancellationstated;outdoorstormrecheckvisible. Not6DecPyrmontconcertorotherpark."
-      },
-      "introZh": "在草地上听圣诞歌、玩杂耍与平衡挑战，再和孩子一起做手工、认识Santa。",
-      "introEn": "Share Christmas songs on the grass, try circus balance and juggling, then enjoy crafts and a visit from Santa.",
-      "noteZh": "带野餐垫，热门时段可能拥挤；周末有雷雨风险，出发前确认。现场设安静区、无障碍厕所与实时字幕。",
-      "noteEn": "Bring a picnic rug and expect crowds. Recheck weather updates before leaving; the event lists a quiet space, accessible toilets and live captions.",
-      "timeShortZh": "周日 17:30–20:30",
-      "timeShortEn": "Sun 5:30–8:30pm",
+      "introZh": "和孩子逛手作礼物与陶艺摊，听现场音乐，再一起挑摊位美食当晚餐。",
+      "introEn": "Browse handmade gifts and pottery with the kids, then share live music and dinner from the food stalls.",
+      "noteZh": "使用104 Maxwell Street礼堂入口，不是其他学校地址。周四炎热且傍晚有雷雨可能，出发前查主办方公告。",
+      "noteEn": "Use the hall at 104 Maxwell Street, not another school address. Thursday may be hot with evening storms; check organiser updates before leaving.",
+      "timeShortZh": "周四 17:30–20:30",
+      "timeShortEn": "Thu 5:30–8:30pm",
       "showFullTime": false,
-      "referenceZh": "City of Sydney",
-      "referenceEn": "City of Sydney",
+      "referenceZh": "Turramurra High School · Ku-ring-gai Council",
+      "referenceEn": "Turramurra High School · Ku-ring-gai Council",
       "copyReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.cityofsydney.nsw.gov.au/events/rosebery-christmas-concert",
-        "evidence": "27Nov exactCitySydneyRosebery read29Nov17:30-20:30/Turruwul115Rothschild/free,circusdropzone/craft/tabletennis/Jenga,photos$5donation/facepaintdonation,quietspace/livecaptions/access toilets,crowd/picnicadvice. No cancellationstated;outdoorstormrecheckvisible. Not6DecPyrmontconcertorotherpark."
+        "checkedAt": "2026-12-01",
+        "url": "https://www.krg.nsw.gov.au/Things-to-do/Whats-on/Turramurra-High-School-Twilight-Christmas-Market",
+        "evidence": "1Dec exactKu-ring-gai normalbrowser:3Dec2026 17:30-20:30/104MaxwellSchoolHall/Free/allcommunitywelcome/handmadegifts/food/outdoorentertainment. ActualP&Ctwilightmarkets.ths.community2026agreesdatehours/artisans/food. Notdrop-offschoolprogramme;noentrybookingprerequisite orcancellationstated. BOM30Novforecast3Dechot/possiblestorm,recheckvisible."
       }
     },
-    "https://whatson.cityofsydney.nsw.gov.au/events/christmas-in-pyrmont": {
-      "kind": "festival",
-      "dateZh": "11月29日",
-      "dateEn": "29 NOV",
-      "dates": [
-        "2026-11-29"
-      ],
-      "dateReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-in-pyrmont",
-        "evidence": "27Nov exactCitySydneyChristmasInPyrmont read29Nov10-16/free;actualorganiserchristmasinpyrmont.org.au2026header confirmsJohnStreetANDJohnStreetSquare,market/music/childrenactivities/Santa/charity. Do notsubstitutegenericcommunitycentreor6DecPirramaParkconcert. No cancellation/ticketprerequisite stated;weathercheckvisible."
-      },
-      "introZh": "在街区市集挑节日礼物、听本地音乐，和孩子找Santa与儿童活动，顺便支持社区慈善。",
-      "introEn": "Browse festive gifts and local music, finding Santa and children’s activities together while supporting neighbourhood charities.",
-      "noteZh": "地点是John Street与John Street Square，不是12月6日Pirrama Park音乐会；出发前查天气及主办方公告。",
-      "noteEn": "Go to John Street and John Street Square, not the separate 6 December concert at Pirrama Park. Check weather and organiser updates before leaving.",
-      "timeShortZh": "周日 10:00–16:00",
-      "timeShortEn": "Sun 10am–4pm",
-      "showFullTime": false,
-      "referenceZh": "Christmas in Pyrmont · City of Sydney",
-      "referenceEn": "Christmas in Pyrmont · City of Sydney",
-      "copyReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-in-pyrmont",
-        "evidence": "27Nov exactCitySydneyChristmasInPyrmont read29Nov10-16/free;actualorganiserchristmasinpyrmont.org.au2026header confirmsJohnStreetANDJohnStreetSquare,market/music/childrenactivities/Santa/charity. Do notsubstitutegenericcommunitycentreor6DecPirramaParkconcert. No cancellation/ticketprerequisite stated;weathercheckvisible."
-      }
-    },
-    "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-markets": {
+    "https://whatson.cityofsydney.nsw.gov.au/events/festive-makers-market": {
       "kind": "event",
-      "dateZh": "11月28日起",
-      "dateEn": "FROM 28 NOV",
+      "dateZh": "12月3日",
+      "dateEn": "3 DEC",
       "dates": [
-        "2026-11-28",
-        "2026-11-29",
+        "2026-12-03"
+      ],
+      "dateReview": {
+        "checkedAt": "2026-12-01",
+        "url": "https://whatson.cityofsydney.nsw.gov.au/events/festive-makers-market",
+        "evidence": "1Dec freshCitySydney exactdetail3Dec16-21/QueensSquare/free. ActualMHNSWnormalbrowserfestive-makers-market statesEntryisfreeforall/Freeentry/noreservationbutton,craftstalls/foodtrucks/music;notold$5fee. No cancellationstated. Museumgalleryextensionnotpromised;outdoorweatheradvicecurrent."
+      },
+      "introZh": "在历史营房庭院逛手作礼物与艺术摊，和孩子听音乐、挑甜点，分享一顿黄昏餐车晚餐。",
+      "introEn": "Browse handmade gifts in the historic barracks courtyard, sharing music, sweet treats and a food-truck dinner together.",
+      "noteZh": "本卡是周四黄昏市集，不代表博物馆所有展区延时开放。炎热及雷雨可能影响户外安排，临行再查公告。",
+      "noteEn": "This is the Thursday evening market, not extended opening for every museum gallery. Recheck outdoor plans for heat and possible storms.",
+      "timeShortZh": "周四 16:00–21:00",
+      "timeShortEn": "Thu 4–9pm",
+      "showFullTime": false,
+      "referenceZh": "Museums of History NSW",
+      "referenceEn": "Museums of History NSW",
+      "copyReview": {
+        "checkedAt": "2026-12-01",
+        "url": "https://whatson.cityofsydney.nsw.gov.au/events/festive-makers-market",
+        "evidence": "1Dec freshCitySydney exactdetail3Dec16-21/QueensSquare/free. ActualMHNSWnormalbrowserfestive-makers-market statesEntryisfreeforall/Freeentry/noreservationbutton,craftstalls/foodtrucks/music;notold$5fee. No cancellationstated. Museumgalleryextensionnotpromised;outdoorweatheradvicecurrent."
+      }
+    },
+    "https://whatson.cityofsydney.nsw.gov.au/events/eq-markets-every-wed-and-sat-at-the-entertainment-quarter": {
+      "kind": "event",
+      "dateZh": "12月2日",
+      "dateEn": "2 DEC",
+      "dates": [
+        "2026-12-02"
+      ],
+      "dateReview": {
+        "checkedAt": "2026-12-01",
+        "url": "https://whatson.cityofsydney.nsw.gov.au/events/eq-markets-every-wed-and-sat-at-the-entertainment-quarter",
+        "evidence": "1Dec exactCitySydneyEQMarkets rereadWed/Sat08-14/14Jan-19Dec2026/122LangMooreParkunderMarketCanopy/free/produce/growers/artisanfood. Calendarintersection2DeconlybeforenextFriday4Dec;notSundayFrenchmarket. No registration/cancellationstated;currentheatUVadvicewithoutinventedclosure."
+      },
+      "introZh": "在遮棚下认识农夫与手作摊主，和孩子挑水果、面包和小吃，把一次买菜变成小旅行。",
+      "introEn": "Meet growers and makers under the canopy, choosing fresh produce, bread and treats for a relaxed family wander.",
+      "noteZh": "本期只列周三2日；下次周六场属于下期。带水并注意防晒，出发前确认当天公告。",
+      "noteEn": "Only Wednesday 2 December falls in the remaining edition; Saturday belongs to the next one. Bring water, use sun protection and check updates.",
+      "timeShortZh": "周三 08:00–14:00",
+      "timeShortEn": "Wed 8am–2pm",
+      "showFullTime": true,
+      "referenceZh": "Entertainment Quarter · City of Sydney",
+      "referenceEn": "Entertainment Quarter · City of Sydney",
+      "copyReview": {
+        "checkedAt": "2026-12-01",
+        "url": "https://whatson.cityofsydney.nsw.gov.au/events/eq-markets-every-wed-and-sat-at-the-entertainment-quarter",
+        "evidence": "1Dec exactCitySydneyEQMarkets rereadWed/Sat08-14/14Jan-19Dec2026/122LangMooreParkunderMarketCanopy/free/produce/growers/artisanfood. Calendarintersection2DeconlybeforenextFriday4Dec;notSundayFrenchmarket. No registration/cancellationstated;currentheatUVadvicewithoutinventedclosure."
+      }
+    },
+    "https://whatson.cityofsydney.nsw.gov.au/events/choirs-in-the-city-martin-place": {
+      "kind": "show",
+      "dateZh": "12月1–3日",
+      "dateEn": "1–3 DEC",
+      "dates": [
+        "2026-12-01",
         "2026-12-02",
         "2026-12-03"
       ],
       "dateReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-markets",
-        "evidence": "27Nov exactCitySydneyMartinMarkets datedcalendar read28/29Nov+2/3Dec11-21:15/free,60gift/foodstalls,MartinPlace. Mon30/Tue1notmarketdays;Saturday28wreathbookingsessential,notinventedavailableworkshop. Dec4+nextedition. Newcurrentweekopeningnotoldmarket;weathercheckvisible,novenuehomepagefallback."
+        "checkedAt": "2026-12-01",
+        "url": "https://whatson.cityofsydney.nsw.gov.au/events/choirs-in-the-city-martin-place",
+        "evidence": "1Dec exactChoirsMartinPlace rereaddaily18-20/1-21Dec/free/underChristmastree;actual1SydneyHarmony/2SydneyStreetChoir/3UnleashedCommunityChoir. Treecolourlightsfrom20every15mseparatefromchoirhours. PriorMorekeypromotedunchanged;no booking/cancellationnotice."
       },
-      "introZh": "在圣诞树下发现手作礼物、尝节日小吃，和孩子边逛摊位边感受市中心的灯光与音乐。",
-      "introEn": "Discover handmade gifts and festive treats beneath the Christmas tree, sharing market stalls, music and city lights together.",
-      "noteZh": "本期只在周六、周日及下周三、周四开市，周一和周二不开。28日花环工作坊需另外预约，未保证余位；户外行程先查天气。",
-      "noteEn": "Open this Saturday, Sunday, Wednesday and Thursday, not Monday or Tuesday. The 28 November wreath workshop needs separate booking; places are not guaranteed. Check weather before travelling.",
-      "timeShortZh": "周六、日及下周三、四 11:00–21:15",
-      "timeShortEn": "Sat/Sun/Wed/Thu 11am–9:15pm",
+      "introZh": "在大圣诞树下听社区合唱团唱颂歌，和孩子找熟悉的旋律，再看夜色中的街区灯饰。",
+      "introEn": "Listen to local choirs beneath the Christmas tree, share familiar carols and explore the festive lights together.",
+      "noteZh": "1日Sydney Harmony、2日Sydney Street Choir、3日Unleashed Community Choir，均18:00开唱；天气变化请查当天公告。",
+      "noteEn": "Hear Sydney Harmony on 1 December, Sydney Street Choir on 2 December and Unleashed Community Choir on 3 December, each from 6pm. Check weather updates.",
+      "timeShortZh": "周二至周四 18:00–20:00",
+      "timeShortEn": "Tue–Thu 6–8pm",
+      "showFullTime": true,
+      "referenceZh": "City of Sydney",
+      "referenceEn": "City of Sydney",
+      "copyReview": {
+        "checkedAt": "2026-12-01",
+        "url": "https://whatson.cityofsydney.nsw.gov.au/events/choirs-in-the-city-martin-place",
+        "evidence": "1Dec exactChoirsMartinPlace rereaddaily18-20/1-21Dec/free/underChristmastree;actual1SydneyHarmony/2SydneyStreetChoir/3UnleashedCommunityChoir. Treecolourlightsfrom20every15mseparatefromchoirhours. PriorMorekeypromotedunchanged;no booking/cancellationnotice."
+      }
+    },
+    "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-markets": {
+      "kind": "event",
+      "dateZh": "12月2–3日",
+      "dateEn": "2–3 DEC",
+      "dates": [
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "dateReview": {
+        "checkedAt": "2026-12-01",
+        "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-markets",
+        "evidence": "1Dec exactMartinPlaceMarkets actualdatedtable2/3Dec11-21:15/free/60stalls,WedSatpatternplusselecteddates;no1Decopening.28Novworkshopended,5/12Decoutsideedition,notadvertisedavailable. No currentcancellation/bookingrequirementforentry. Retainedstablekey;remainingroute2/3only."
+      },
+      "introZh": "在大圣诞树旁挑手作礼物、尝节日小吃，和孩子逛不同摊位，享受入夜后的市中心。",
+      "introEn": "Browse handmade gifts and festive food beneath the giant Christmas tree, sharing discoveries as the city lights up.",
+      "noteZh": "本期剩余周三、周四开放，周二没有市集。此前周六手作课不在本期剩余日程内；留意炎热及雷雨公告。",
+      "noteEn": "Open Wednesday and Thursday, not Tuesday. Saturday workshops are outside the remaining edition; check heat and storm updates before travelling.",
+      "timeShortZh": "周三、周四 11:00–21:15",
+      "timeShortEn": "Wed/Thu 11am–9:15pm",
       "showFullTime": true,
       "referenceZh": "Cambridge Markets · City of Sydney",
       "referenceEn": "Cambridge Markets · City of Sydney",
       "copyReview": {
-        "checkedAt": "2026-11-27",
+        "checkedAt": "2026-12-01",
         "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-markets",
-        "evidence": "27Nov exactCitySydneyMartinMarkets datedcalendar read28/29Nov+2/3Dec11-21:15/free,60gift/foodstalls,MartinPlace. Mon30/Tue1notmarketdays;Saturday28wreathbookingsessential,notinventedavailableworkshop. Dec4+nextedition. Newcurrentweekopeningnotoldmarket;weathercheckvisible,novenuehomepagefallback."
+        "evidence": "1Dec exactMartinPlaceMarkets actualdatedtable2/3Dec11-21:15/free/60stalls,WedSatpatternplusselecteddates;no1Decopening.28Novworkshopended,5/12Decoutsideedition,notadvertisedavailable. No currentcancellation/bookingrequirementforentry. Retainedstablekey;remainingroute2/3only."
       },
       "route": {
-        "summaryZh": "傍晚市集 · 市政厅夜间灯光",
-        "summaryEn": "Evening market · Town Hall lights",
+        "summaryZh": "圣诞礼物市集 · Town Hall外墙灯光",
+        "summaryEn": "Christmas market · Town Hall lights",
         "steps": [
           [
             "先",
             "First",
-            "Martin Place圣诞市集",
+            "Martin Place Christmas Markets",
             "Martin Place Christmas Markets",
             "Martin Place, Sydney NSW"
           ],
           [
             "再任选",
             "Optional next",
-            "Sydney Town Hall灯光秀",
+            "Sydney Town Hall圣诞外墙灯光",
             "Sydney Town Hall Christmas lights",
             "Sydney Town Hall, 483 George Street, Sydney NSW"
           ]
         ],
         "purposes": [
           [
-            "挑手作礼物、看圣诞树",
-            "Browse gifts beneath the Christmas tree"
+            "逛手作礼物与节日美食摊",
+            "Browse handmade gifts and festive food"
           ],
           [
-            "看市政厅外墙圣诞动画",
-            "See festive animations on the Town Hall facade"
+            "看历史建筑外墙动画",
+            "Watch animations across the historic facade"
           ]
         ],
-        "noteZh": "仅适用于11月28、29日及12月2、3日：市集11:00–21:15，市政厅灯光20:00–23:59。两站均为户外；按天气与孩子体力选去，临行确认公告。",
-        "noteEn": "For 28/29 November and 2/3 December only: the market opens 11am–9:15pm; Town Hall lights run 8–11:59pm. Both stops are outdoors; check updates and choose according to weather and family energy.",
+        "noteZh": "仅适用于12月2、3日：市集11:00–21:15，Town Hall外墙灯光20:00–23:59。晚间一站按孩子体力选去；带水并留意天气，不承诺步行时长。",
+        "noteEn": "For 2 and 3 December only: the market is 11am–9:15pm; Town Hall facade lights run 8–11:59pm. Add the evening stop if the family feels like it; bring water and check weather.",
         "sources": [
           [
             "City of Sydney: Martin Place Markets",
@@ -279,182 +181,148 @@
             "https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-christmas-lights-show"
           ]
         ],
-        "checkedAt": "2026-11-27",
-        "evidence": "27Nov bothexactCitySydney pagesread:actualmarket4currentdates11-21:15andTownHallnightly20-23:59/483George26Nov-26Dec/free. Planusesoverlappingeveninghours,notassumedMonTueopeningorpre20lights. No inventedwalkingtimeoraccessfacilities;weatherandoptionalstopretained."
+        "checkedAt": "2026-12-01",
+        "evidence": "1Dec both exactcityeventpages re-readmarket2/3Dec11-21:15 andTownHallnightly20-23:59/483George/freeoutdoor. Remainingdaysonly,nooldweekendroute,noinventedtraveltime/facilities."
       }
     },
-    "https://whatson.melbourne.vic.gov.au/things-to-do/christmas-tree-lighting": {
-      "kind": "festival",
-      "dateZh": "11月27日",
-      "dateEn": "27 NOV",
+    "https://www.georgesriver.nsw.gov.au/Community/Events/What%E2%80%99s-On-Event-Information/Exhibition-Michele-Beevors-Anatomy-Lessons": {
+      "kind": "exhibition",
+      "dateZh": "展至12月6日",
+      "dateEn": "UNTIL 6 DEC",
       "dates": [
-        "2026-11-27"
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
       ],
       "dateReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.melbourne.vic.gov.au/things-to-do/christmas-tree-lighting",
-        "evidence": "27Nov fresh exactCityMelbourneTreeLighting read27Nov18:30-21/FedSquareSwanstonFlinders/free/nobooking,DJ/GleeClub/jazz/Santa/rovingcharacters/countdown. No separateexactlightingtimemadeup. MatchingChristmasSquareexplicit28Novnotreeshowsretained;notassumedrepeatSaturday. No cancellation/capacityclosure stated."
+        "checkedAt": "2026-12-01",
+        "url": "https://www.georgesriver.nsw.gov.au/Community/Events/What%E2%80%99s-On-Event-Information/Exhibition-Michele-Beevors-Anatomy-Lessons",
+        "evidence": "1Dec exactGeorgesRiverdetail12Sep-6Dec2026/14MacMahonHurstville/TueSat10-16/free/nobooking/life-sizedknittedanimalskeletons/griefextinction. NotCliveJamesKogarahothercalendar. Sourcecurrentnoexhibitionclosure;warningretainedandnotaliveanimalshow."
       },
-      "introZh": "和孩子听现场圣诞音乐、找Santa与巡游精灵，一起倒数迎接广场圣诞树亮起的时刻。",
-      "introEn": "Share live Christmas music, Santa and roaming elves, then join the family countdown as Fed Square’s tree lights up.",
-      "noteZh": "这是周五晚的开幕活动；不是周六场次。Christmas Square另有公告：11月28日没有树灯光秀。",
-      "noteEn": "This opening event is on Friday evening, not Saturday. Christmas Square separately advises there are no tree shows on 28 November.",
-      "timeShortZh": "周五 18:30–21:00",
-      "timeShortEn": "Fri 6:30–9pm",
-      "showFullTime": true,
-      "referenceZh": "City of Melbourne · Fed Square",
-      "referenceEn": "City of Melbourne · Fed Square",
+      "introZh": "近看毛线包覆的等身动物骨骼雕塑，和孩子观察身体结构，聊聊动物与环境的关系。",
+      "introEn": "Examine life-sized animal skeleton sculptures wrapped in knitted wool, exploring anatomy and our relationship with wildlife together.",
+      "noteZh": "涉及动物骨骼、死亡与物种消失，先判断孩子是否适应；不是活体动物体验。本卡只列Hurstville场馆。",
+      "noteEn": "The works explore animal skeletons, death and extinction; consider your child’s sensitivity. This is not a live-animal encounter. These hours are for Hurstville only.",
+      "timeShortZh": "周二至周四 10:00–16:00",
+      "timeShortEn": "Tue–Thu 10am–4pm",
+      "showFullTime": false,
+      "referenceZh": "Georges River Council",
+      "referenceEn": "Georges River Council",
       "copyReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.melbourne.vic.gov.au/things-to-do/christmas-tree-lighting",
-        "evidence": "27Nov fresh exactCityMelbourneTreeLighting read27Nov18:30-21/FedSquareSwanstonFlinders/free/nobooking,DJ/GleeClub/jazz/Santa/rovingcharacters/countdown. No separateexactlightingtimemadeup. MatchingChristmasSquareexplicit28Novnotreeshowsretained;notassumedrepeatSaturday. No cancellation/capacityclosure stated."
+        "checkedAt": "2026-12-01",
+        "url": "https://www.georgesriver.nsw.gov.au/Community/Events/What%E2%80%99s-On-Event-Information/Exhibition-Michele-Beevors-Anatomy-Lessons",
+        "evidence": "1Dec exactGeorgesRiverdetail12Sep-6Dec2026/14MacMahonHurstville/TueSat10-16/free/nobooking/life-sizedknittedanimalskeletons/griefextinction. NotCliveJamesKogarahothercalendar. Sourcecurrentnoexhibitionclosure;warningretainedandnotaliveanimalshow."
       }
     },
-    "https://www.imaginefrankston.com.au/Visit/Events/Frankstons-Christmas-Festival": {
-      "kind": "festival",
-      "dateZh": "11月28日",
-      "dateEn": "28 NOV",
+    "https://whatson.cityofsydney.nsw.gov.au/events/little-sydney-lives-exhibition": {
+      "kind": "exhibition",
+      "dateZh": "持续展出",
+      "dateEn": "ON NOW",
       "dates": [
-        "2026-11-28"
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
       ],
       "dateReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://www.imaginefrankston.com.au/Visit/Events/Frankstons-Christmas-Festival",
-        "evidence": "27Nov exactImagineFrankston councilprogramme plus16Novcouncilnews:28Nov16-21/30Daveycitycentre+FrankstonPark,freeentry;YoungStparade16:30/lightfireworks20:45. Ridespaidageheightadultconditions,childrenadultsupervision,parkcapacity/no metalchairs/alcohol/glass/shadetents,roadcarparkclosures/publictransport/weatherupdateadvice. LowSensoryZoneYoungSt/currenttoiletsverified. No currentcancellationstated."
+        "checkedAt": "2026-12-01",
+        "url": "https://whatson.cityofsydney.nsw.gov.au/events/little-sydney-lives-exhibition",
+        "evidence": "1Dec exactLittleSydneyLivesExhibition26Sep2026-30Jun2027/CustomsHouseLevel2/31Alfred/free/MonFri10-18.2026finalistphotographsby5-12yearolds,notagegateforvisitors/notstorytimeorcurrentcompetitionentry. Mobilityaccess/audiodescriptionlisted. No currentclosure/bookingrequirement."
       },
-      "introZh": "看街头巡游、听圣诞音乐，和孩子玩马戏与手工，再等待松树点灯和烟花点亮海湾夜空。",
-      "introEn": "Watch the parade, share Christmas music, circus play and crafts, then enjoy the tree lighting and fireworks together.",
-      "familyFitZh": "儿童须全程由成人看护；游乐项目另有年龄、身高及陪同限制",
-      "familyFitEn": "Children require adult supervision; rides have additional age, height and accompaniment conditions",
-      "noteZh": "巡游16:30在Young Street，点灯烟花20:45。道路和停车场封闭，建议公交。Frankston Park限容量，禁金属框椅、酒精、玻璃及遮阳篷；临行查天气更新。",
-      "noteEn": "Parade: 4:30pm on Young Street; lighting/fireworks: 8:45pm. Road and carpark closures favour public transport. Frankston Park has capacity limits; no metal-framed chairs, alcohol, glass or shade tents. Check weather updates.",
-      "timeShortZh": "周六 16:00–21:00",
-      "timeShortEn": "Sat 4–9pm",
-      "showFullTime": true,
-      "referenceZh": "Frankston City Council",
-      "referenceEn": "Frankston City Council",
+      "introZh": "从孩子拍下的日常照片里找有趣细节，和家人聊聊不同视角，再想一个自己的拍摄主题。",
+      "introEn": "Explore children’s photographs, spot everyday surprises together and plan a subject for your own family photos.",
+      "timeShortZh": "周二至周四 10:00–18:00",
+      "timeShortEn": "Tue–Thu 10am–6pm",
+      "showFullTime": false,
+      "referenceZh": "City of Sydney",
+      "referenceEn": "City of Sydney",
       "copyReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://www.imaginefrankston.com.au/Visit/Events/Frankstons-Christmas-Festival",
-        "evidence": "27Nov exactImagineFrankston councilprogramme plus16Novcouncilnews:28Nov16-21/30Daveycitycentre+FrankstonPark,freeentry;YoungStparade16:30/lightfireworks20:45. Ridespaidageheightadultconditions,childrenadultsupervision,parkcapacity/no metalchairs/alcohol/glass/shadetents,roadcarparkclosures/publictransport/weatherupdateadvice. LowSensoryZoneYoungSt/currenttoiletsverified. No currentcancellationstated."
-      },
-      "noteEmphasis": {
-        "zh": [
-          "巡游16:30在Young Street，点灯烟花20:45"
-        ],
-        "en": [
-          "Parade: 4:30pm on Young Street; lighting/fireworks: 8:45pm"
-        ]
+        "checkedAt": "2026-12-01",
+        "url": "https://whatson.cityofsydney.nsw.gov.au/events/little-sydney-lives-exhibition",
+        "evidence": "1Dec exactLittleSydneyLivesExhibition26Sep2026-30Jun2027/CustomsHouseLevel2/31Alfred/free/MonFri10-18.2026finalistphotographsby5-12yearolds,notagegateforvisitors/notstorytimeorcurrentcompetitionentry. Mobilityaccess/audiodescriptionlisted. No currentclosure/bookingrequirement."
       }
     },
-    "https://www.wyndham.vic.gov.au/whats-on/movies-park-sing": {
-      "kind": "show",
-      "dateZh": "11月28日",
-      "dateEn": "28 NOV",
+    "https://whatson.cityofsydney.nsw.gov.au/events/dig-it": {
+      "kind": "exhibition",
+      "dateZh": "持续体验",
+      "dateEn": "ON NOW",
       "dates": [
-        "2026-11-28"
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
       ],
       "dateReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://www.wyndham.vic.gov.au/whats-on/movies-park-sing",
-        "evidence": "27Nov exactWyndhamSing detail andofficialMoviesInParkFAQ read28Nov17-20/KendallStActivationSpace/free/nobooking/film18/popcornfacepaintfrom17. Adultsupervision/closedcaptions/chairsrear-side/no tablesumbrellasmarquees/alcohol/smoking/warmclothes/weathercancellationcheckconfirmed. DecemberElf/Santaoutsideeditionnotpromised;no currentcancellationnoticed."
+        "checkedAt": "2026-12-01",
+        "url": "https://whatson.cityofsydney.nsw.gov.au/events/dig-it",
+        "evidence": "1Dec exactDigItCitySydney daily10-13/to28Feb2027/MuseumSydneycornerPhillipBridge/free/digitalexcavation/fragments/sketchwholefamily. Noreservationprerequisite orcurrentcancellationstated. Explicit13finish,notmuseumfull-dayhoursorphysicaldig."
       },
-      "introZh": "带野餐垫在草地上看动物歌手追梦，开场前和孩子吃爆米花、玩脸绘与现场娱乐。",
-      "introEn": "Watch animal singers chase their dreams on an outdoor screen, sharing popcorn, face painting and entertainment before the film.",
-      "familyFitZh": "儿童须全程成人陪同；电影提供字幕",
-      "familyFitEn": "Children need adult supervision throughout; the film includes closed captions",
-      "noteZh": "18:00开映，带毯与保暖衣；椅子放侧后方，禁桌、伞、帐篷、酒精及吸烟。恶劣天气可能改期或取消，出门前查市议会更新。",
-      "noteEn": "Film starts at 6pm: bring a rug and warm layers. Chairs go to the side or rear; no tables, umbrellas, marquees, alcohol or smoking. Check council updates for weather changes.",
-      "timeShortZh": "周六17:00–20:00 · 电影18:00",
-      "timeShortEn": "Sat 5–8pm · Film 6pm",
-      "showFullTime": true,
-      "referenceZh": "Wyndham City",
-      "referenceEn": "Wyndham City",
+      "introZh": "在数字挖掘现场寻找文物碎片，和孩子拼出线索、画下发现，一起体验考古学家的工作。",
+      "introEn": "Dig for digital artefacts, piece together fragments and sketch your finds, trying an archaeologist’s work together.",
+      "noteZh": "体验13:00结束，不能按博物馆其他展区的开放时间安排；不是户外实体挖掘。",
+      "noteEn": "The experience finishes at 1pm, before other museum galleries may close. This is digital archaeology, not an outdoor excavation.",
+      "timeShortZh": "周二至周四 10:00–13:00",
+      "timeShortEn": "Tue–Thu 10am–1pm",
+      "showFullTime": false,
+      "referenceZh": "Museums of History NSW · City of Sydney",
+      "referenceEn": "Museums of History NSW · City of Sydney",
       "copyReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://www.wyndham.vic.gov.au/whats-on/movies-park-sing",
-        "evidence": "27Nov exactWyndhamSing detail andofficialMoviesInParkFAQ read28Nov17-20/KendallStActivationSpace/free/nobooking/film18/popcornfacepaintfrom17. Adultsupervision/closedcaptions/chairsrear-side/no tablesumbrellasmarquees/alcohol/smoking/warmclothes/weathercancellationcheckconfirmed. DecemberElf/Santaoutsideeditionnotpromised;no currentcancellationnoticed."
+        "checkedAt": "2026-12-01",
+        "url": "https://whatson.cityofsydney.nsw.gov.au/events/dig-it",
+        "evidence": "1Dec exactDigItCitySydney daily10-13/to28Feb2027/MuseumSydneycornerPhillipBridge/free/digitalexcavation/fragments/sketchwholefamily. Noreservationprerequisite orcurrentcancellationstated. Explicit13finish,notmuseumfull-dayhoursorphysicaldig."
       }
     },
-    "https://whatson.melbourne.vic.gov.au/things-to-do/melbourne-makers-market": {
+    "https://www.artsaccess.com.au/whats-on/alter-state-the-collections-project/": {
+      "kind": "exhibition",
+      "dateZh": "12月2–3日",
+      "dateEn": "2–3 DEC",
+      "dates": [
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "dateReview": {
+        "checkedAt": "2026-12-01",
+        "url": "https://www.artsaccess.com.au/whats-on/alter-state-the-collections-project/",
+        "evidence": "1Dec actualAAVdetail andnormalbrowserArtsCentre cohost2/3Dec12-18/free/LeaperFamilyPavilionFoyer100StKilda;threeArtstopartistsrespondAPACarchives. Bothlocationheaders+officialHumanitixagreefoyer;olderbodyLevel8conflictvisible. VenueandHumanitix3Dec11tour versusAAV15,tourbookingrequired/noinventorypromised. Launch2Dec17:30separatefrompublichours. Noexhibitioncancellation/entrybookingstated."
+      },
+      "introZh": "从马戏与剧场档案出发，看三位艺术家重新创作，和孩子聊记忆、身份与表演。",
+      "introEn": "Discover three artists’ responses to circus and theatre archives, sharing ideas about memory, identity and performance.",
+      "noteZh": "入口按Leaper Family Pavilion前厅指引，旧正文仍写Level 8。触觉导览另需预约；官网列11:00与15:00两种时刻，预约前确认。",
+      "noteEn": "Follow signs for the Leaper Family Pavilion foyer; older text still says Level 8. Tactile tours require separate booking; official pages disagree between 11am and 3pm, so confirm first.",
+      "timeShortZh": "周三、周四 12:00–18:00",
+      "timeShortEn": "Wed/Thu noon–6pm",
+      "showFullTime": true,
+      "referenceZh": "Arts Access Victoria · Arts Centre Melbourne",
+      "referenceEn": "Arts Access Victoria · Arts Centre Melbourne",
+      "copyReview": {
+        "checkedAt": "2026-12-01",
+        "url": "https://www.artsaccess.com.au/whats-on/alter-state-the-collections-project/",
+        "evidence": "1Dec actualAAVdetail andnormalbrowserArtsCentre cohost2/3Dec12-18/free/LeaperFamilyPavilionFoyer100StKilda;threeArtstopartistsrespondAPACarchives. Bothlocationheaders+officialHumanitixagreefoyer;olderbodyLevel8conflictvisible. VenueandHumanitix3Dec11tour versusAAV15,tourbookingrequired/noinventorypromised. Launch2Dec17:30separatefrompublichours. Noexhibitioncancellation/entrybookingstated."
+      }
+    },
+    "https://whatson.melbourne.vic.gov.au/things-to-do/the-christmas-night-market": {
       "kind": "event",
-      "dateZh": "11月28日",
-      "dateEn": "28 NOV",
+      "dateZh": "12月2日",
+      "dateEn": "2 DEC",
       "dates": [
-        "2026-11-28"
+        "2026-12-02"
       ],
       "dateReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.melbourne.vic.gov.au/things-to-do/melbourne-makers-market",
-        "evidence": "27Nov exactCityMelbourneMelbourneMakersMarket read28Nov10-15/CitySquareSwanstonSt/free/nobooking,ceramics/jewellery/textiles/localmakers/music/rovingperformance. Newdatedcurrentweekfind,notgenericRoseStreetorFedSquare. No cancellation/capacityclosurestated;outdoorweathercheckvisible."
+        "checkedAt": "2026-12-01",
+        "url": "https://whatson.melbourne.vic.gov.au/things-to-do/the-christmas-night-market",
+        "evidence": "1Dec exactCityMelbChristmasNightMarket actualtable2Dec17-22/QueenStQVM/free/nobooking/choirs/rovingstiltwalkers/photo/reindeerpettingzoolisted. PriorMorekeypromotedunchanged;9/16outsideremainingedition. No currentcancellation/capacityclosurestated;noinventedactivitysessiontimes."
       },
-      "introZh": "和本地设计师聊陶艺、首饰与织物，带孩子观察不同材质，再听街头音乐和巡游表演。",
-      "introEn": "Meet local makers of ceramics, jewellery and textiles, exploring materials together while enjoying live music and roaming performers.",
-      "noteZh": "地点是Swanston Street的City Square，不是Fed Square；户外活动出发前查天气与主办方公告。",
-      "noteEn": "Go to City Square on Swanston Street, not Fed Square. Check weather and organiser updates before this outdoor outing.",
-      "timeShortZh": "周六 10:00–15:00",
-      "timeShortEn": "Sat 10am–3pm",
-      "showFullTime": false,
-      "referenceZh": "Melbourne Makers’ Market · City of Melbourne",
-      "referenceEn": "Melbourne Makers’ Market · City of Melbourne",
+      "introZh": "在老市场棚下挑手作礼物、尝街头美食，和孩子听颂歌、找驯鹿，感受夏夜圣诞气氛。",
+      "introEn": "Browse handmade gifts and street food beneath the heritage sheds, enjoying festive choirs and spotting reindeer together.",
+      "noteZh": "本期只在周三2日举行；是晚间活动，请按孩子体力安排，出发前查天气及主办方公告。",
+      "noteEn": "Only Wednesday 2 December falls in this edition. Plan for an evening outing and check weather and organiser updates before leaving.",
+      "timeShortZh": "周三 17:00–22:00",
+      "timeShortEn": "Wed 5–10pm",
+      "showFullTime": true,
+      "referenceZh": "Queen Victoria Market · City of Melbourne",
+      "referenceEn": "Queen Victoria Market · City of Melbourne",
       "copyReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.melbourne.vic.gov.au/things-to-do/melbourne-makers-market",
-        "evidence": "27Nov exactCityMelbourneMelbourneMakersMarket read28Nov10-15/CitySquareSwanstonSt/free/nobooking,ceramics/jewellery/textiles/localmakers/music/rovingperformance. Newdatedcurrentweekfind,notgenericRoseStreetorFedSquare. No cancellation/capacityclosurestated;outdoorweathercheckvisible."
-      }
-    },
-    "https://whatson.melbourne.vic.gov.au/things-to-do/taste-of-persia": {
-      "kind": "festival",
-      "dateZh": "11月28日",
-      "dateEn": "28 NOV",
-      "dates": [
-        "2026-11-28"
-      ],
-      "dateReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.melbourne.vic.gov.au/things-to-do/taste-of-persia",
-        "evidence": "27Nov exactCityMelbourneTastePersia read28Nov10-17/TheAtriumFlindersStFedSquare/free/nobooking/YarraFoundationfood/art/community/DJprogramme. SeparateexactTastePersianMusic detail28Nov12-14/TheEdge/tickets36-60NOTincluded;warningvisible,notfreeconcertclaim. No cancellation/bookingclosureonselectedAtriumprogramme."
-      },
-      "introZh": "和孩子认识波斯美食、艺术与社区故事，听现场音乐，支持教育慈善项目。",
-      "introEn": "Explore Persian food, art and community stories together, enjoying live music while supporting an education charity.",
-      "noteZh": "The Edge的音乐舞蹈专场另售票，不包含在本卡的免费Atrium活动中。",
-      "noteEn": "The separate music and dance programme at The Edge is ticketed, not included in this free Atrium outing.",
-      "timeShortZh": "周六 10:00–17:00",
-      "timeShortEn": "Sat 10am–5pm",
-      "showFullTime": false,
-      "referenceZh": "Yarra Foundation · City of Melbourne",
-      "referenceEn": "Yarra Foundation · City of Melbourne",
-      "copyReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.melbourne.vic.gov.au/things-to-do/taste-of-persia",
-        "evidence": "27Nov exactCityMelbourneTastePersia read28Nov10-17/TheAtriumFlindersStFedSquare/free/nobooking/YarraFoundationfood/art/community/DJprogramme. SeparateexactTastePersianMusic detail28Nov12-14/TheEdge/tickets36-60NOTincluded;warningvisible,notfreeconcertclaim. No cancellation/bookingclosureonselectedAtriumprogramme."
-      }
-    },
-    "https://whatson.melbourne.vic.gov.au/things-to-do/river-studios-artisan-christmas-market": {
-      "kind": "event",
-      "dateZh": "11月28日",
-      "dateEn": "28 NOV",
-      "dates": [
-        "2026-11-28"
-      ],
-      "dateReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.melbourne.vic.gov.au/things-to-do/river-studios-artisan-christmas-market",
-        "evidence": "27Nov exactCityMelbourneRiverStudiosArtisanMarket read28Nov10-15:30/firstfloor41-59SimsWestMelbourne/free/nobooking,CreativeSpacesmanaged,manyresidentartistsstalls/glassceramicsprints. Source saysperhapsstudiopeek,notallstudiostourguaranteed. Mobilityaccessselfreported,nospecificliftinvented. No cancellation/bookingclosurestated."
-      },
-      "introZh": "和工作室艺术家聊玻璃、陶艺与绘画，带孩子近看创作，再挑一件独特的手工礼物。",
-      "introEn": "Meet studio artists and explore glass, ceramics and paintings together, finding a distinctive handmade gift.",
-      "noteZh": "市集在一楼；是否可进入个别工作室由艺术家现场安排，不保证全部开放。",
-      "noteEn": "The market is on the first floor. Individual studio visits depend on artists’ arrangements; not every studio is guaranteed open.",
-      "timeShortZh": "周六 10:00–15:30",
-      "timeShortEn": "Sat 10am–3:30pm",
-      "showFullTime": false,
-      "referenceZh": "Creative Spaces · City of Melbourne",
-      "referenceEn": "Creative Spaces · City of Melbourne",
-      "copyReview": {
-        "checkedAt": "2026-11-27",
-        "url": "https://whatson.melbourne.vic.gov.au/things-to-do/river-studios-artisan-christmas-market",
-        "evidence": "27Nov exactCityMelbourneRiverStudiosArtisanMarket read28Nov10-15:30/firstfloor41-59SimsWestMelbourne/free/nobooking,CreativeSpacesmanaged,manyresidentartistsstalls/glassceramicsprints. Source saysperhapsstudiopeek,notallstudiostourguaranteed. Mobilityaccessselfreported,nospecificliftinvented. No cancellation/bookingclosurestated."
+        "checkedAt": "2026-12-01",
+        "url": "https://whatson.melbourne.vic.gov.au/things-to-do/the-christmas-night-market",
+        "evidence": "1Dec exactCityMelbChristmasNightMarket actualtable2Dec17-22/QueenStQVM/free/nobooking/choirs/rovingstiltwalkers/photo/reindeerpettingzoolisted. PriorMorekeypromotedunchanged;9/16outsideremainingedition. No currentcancellation/capacityclosurestated;noinventedactivitysessiontimes."
       }
     },
     "https://www.boroondara.vic.gov.au/events/gallery-series": {
@@ -465,9 +333,9 @@
         "2026-12-02"
       ],
       "dateReview": {
-        "checkedAt": "2026-11-27",
+        "checkedAt": "2026-12-01",
         "url": "https://www.boroondara.vic.gov.au/events/gallery-series",
-        "evidence": "27Nov exactGallerySeries currentprogramme reread2Dec2026 13-14/RosemaryHodgsonLute/free/nobooking/everyonewelcome/360BurwoodHawthorn,ramps/lifts/toilets. Not25NovAnneNormanshakuhachi orold18Novaccordion. SameURLserieskeypreservedwithactualnewperformer/date,currentsalonroutefreshbrowserchecked. No cancellationstated."
+        "evidence": "1Dec exactBoroondara normalbrowser actualtable2Dec2026 13-14/RosemaryHodgsonLute/free/nobooking/everyonewelcome/360Burwood. Currentpage9/16Decotherperformersnotcopied;related15Decsoldoutshowirrelevant. Retainedprogrammeunique key;no currentcancellation."
       },
       "introZh": "听Rosemary Hodgson演奏鲁特琴，认识文艺复兴弦乐的音色，再到同址画廊看本地艺术。",
       "introEn": "Hear Rosemary Hodgson play the lute, exploring Renaissance sounds before browsing local art in the same centre.",
@@ -477,13 +345,13 @@
       "referenceZh": "Boroondara Arts",
       "referenceEn": "Boroondara Arts",
       "copyReview": {
-        "checkedAt": "2026-11-27",
+        "checkedAt": "2026-12-01",
         "url": "https://www.boroondara.vic.gov.au/events/gallery-series",
-        "evidence": "27Nov exactGallerySeries currentprogramme reread2Dec2026 13-14/RosemaryHodgsonLute/free/nobooking/everyonewelcome/360BurwoodHawthorn,ramps/lifts/toilets. Not25NovAnneNormanshakuhachi orold18Novaccordion. SameURLserieskeypreservedwithactualnewperformer/date,currentsalonroutefreshbrowserchecked. No cancellationstated."
+        "evidence": "1Dec exactBoroondara normalbrowser actualtable2Dec2026 13-14/RosemaryHodgsonLute/free/nobooking/everyonewelcome/360Burwood. Currentpage9/16Decotherperformersnotcopied;related15Decsoldoutshowirrelevant. Retainedprogrammeunique key;no currentcancellation."
       },
       "route": {
-        "summaryZh": "午间鲁特琴 · 本地夏季艺术展",
-        "summaryEn": "Lunchtime lute · Local summer art",
+        "summaryZh": "午间鲁特琴 · 同址夏季艺术展",
+        "summaryEn": "Lunchtime lute · Summer art next door",
         "steps": [
           [
             "先",
@@ -510,8 +378,8 @@
             "Explore local paintings, drawings and photography"
           ]
         ],
-        "noteZh": "适用于12月2日：演出13:00–14:00；同址Town Hall Gallery工作日09:00–17:00，周日闭馆。两项均免费，是否加看展览按孩子体力选择。",
-        "noteEn": "For 2 December: the concert is 1–2pm; Town Hall Gallery at the same address opens weekdays 9am–5pm and closes Sundays. Both are free; add the exhibition if the family feels like it.",
+        "noteZh": "适用于12月2日：音乐会13:00–14:00，同址Town Hall Gallery工作日09:00–17:00。两项均免费，是否加看展览按孩子体力选择；不是下周的演出。",
+        "noteEn": "For 2 December: the concert is 1–2pm; Town Hall Gallery at the same address opens weekdays 9am–5pm. Both are free; add the exhibition if the family feels like it.",
         "sources": [
           [
             "Boroondara Arts: Gallery Series",
@@ -522,8 +390,39 @@
             "https://www.boroondara.vic.gov.au/events/2026-boroondara-summer-salon"
           ]
         ],
-        "checkedAt": "2026-11-27",
-        "evidence": "27Nov exactGallerySeries2Dec13-14lute andproductionSummerSalonbrowserread11Nov-23Jan/Free/360Burwood,weekday9-17/Sat12-16/notSunday. Paintings/drawings/photos/ramps/lifts/quietareasverified. Steps/purposesmatchnewperformer;no oldshakuhachi/dateorjourneytimeinvented."
+        "checkedAt": "2026-12-01",
+        "evidence": "1Dec bothBoroondara exactpagesnormalbrowser currentGallery2Dec13-14lute andSummerSalon11Nov-23Jan/free/360Burwood/galleryweekday9-17Sat12-16. Namedstops/purposesmapaligned;nooldperformer/assumedtriptime. Retainedrouteactuallyreread."
+      }
+    },
+    "https://www.acmi.net.au/whats-on/play-on/": {
+      "kind": "exhibition",
+      "dateZh": "持续展出",
+      "dateEn": "ON NOW",
+      "dates": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "dateReview": {
+        "checkedAt": "2026-12-01",
+        "url": "https://www.acmi.net.au/whats-on/play-on/",
+        "evidence": "1Dec exactACMIPlayOn detail24Aug2026-31Jan2027/10-17/GroundFloor/FedSquare/Free/AllAges/threegames;directory1Decopeningconflicts,notcallednew. Flash/loud/photosensitivewarning/Englishtext/bothhandsfinecontrols/companionassistance;Visitunder13parentguardianover18conditionconfirmed. Old19Novearlyclosureirrelevant;no currentclosure/entrybookingprerequisite."
+      },
+      "introZh": "和孩子轮流玩三款澳洲原创街机游戏，解玩具世界的谜题，看看游戏怎样讲故事。",
+      "introEn": "Take turns at three Australian arcade games, solving toy-world puzzles and discovering how games tell stories.",
+      "familyFitZh": "13岁以下须由18岁以上家长或监护人全程陪同；部分游戏可由同伴协助操作",
+      "familyFitEn": "Children younger than 13 need a parent or guardian aged over 18 throughout; companion assistance with controls is welcome",
+      "noteZh": "有强光、闪烁及较大音量，光敏感或对声音敏感者请谨慎；部分提示为英文。详情页显示早已开幕，并非今天新开。",
+      "noteEn": "Includes bright flashes and loud sounds; consider photosensitivity and noise sensitivity. Some instructions are in English. The detail page shows this is an existing exhibition, not a new opening today.",
+      "timeShortZh": "周二至周四 10:00–17:00",
+      "timeShortEn": "Tue–Thu 10am–5pm",
+      "showFullTime": false,
+      "referenceZh": "ACMI",
+      "referenceEn": "ACMI",
+      "copyReview": {
+        "checkedAt": "2026-12-01",
+        "url": "https://www.acmi.net.au/whats-on/play-on/",
+        "evidence": "1Dec exactACMIPlayOn detail24Aug2026-31Jan2027/10-17/GroundFloor/FedSquare/Free/AllAges/threegames;directory1Decopeningconflicts,notcallednew. Flash/loud/photosensitivewarning/Englishtext/bothhandsfinecontrols/companionassistance;Visitunder13parentguardianover18conditionconfirmed. Old19Novearlyclosureirrelevant;no currentclosure/entrybookingprerequisite."
       }
     },
     "https://melbourne.sciencegallery.com/emergence-y": {
@@ -531,29 +430,116 @@
       "dateZh": "展至12月5日",
       "dateEn": "UNTIL 5 DEC",
       "dates": [
-        "2026-11-27",
-        "2026-11-28",
         "2026-12-02",
         "2026-12-03"
       ],
       "dateReview": {
-        "checkedAt": "2026-11-27",
+        "checkedAt": "2026-12-01",
         "url": "https://melbourne.sciencegallery.com/emergence-y",
-        "evidence": "27Nov exactEMERGENCE[Y] andVisit read6Jun-5Dec2026/Free/publicWed-Sat11-17/114GrattanParkville. Current27/28Nov+2/3Decvalid;SunMonTuepublicclosed,tertiaryexclusiveaccessnotpublic. Verticalfarm/coralsoundscape/fungalfashion andallergens/climate/death/medicalwarningverified. No tasting/ageguarantees orbookinginventoryinvented."
+        "evidence": "1Dec exactEMERGENCEandVisit reread6Jun-5Dec2026/free/publicWedSat11-17/114GrattanParkville.2/3Decvalid;TueexclusiveTertiarynotpublic;allergens/climate/death/medicalwarningkept. Verticalfarm/coralsound/fungalfashionverified,no tasting/ageguarantee/currentcancellation."
       },
       "introZh": "从城市农场、珊瑚声景到真菌时装，和孩子一起想象生命怎样适应变化中的世界。",
       "introEn": "Explore a vertical farm, coral soundscapes and fungal fashion, imagining together how life adapts to a changing world.",
-      "noteZh": "周日至周二不对公众开放。展览含潜在过敏原、气候危机、死亡与医学主题，请先判断孩子是否适应。",
-      "noteEn": "Closed to the public Sunday–Tuesday. Contains potential allergens and climate crisis, death and medical themes; consider your child’s sensitivity.",
-      "timeShortZh": "周五、六及下周三、四 11:00–17:00",
-      "timeShortEn": "Fri/Sat/Wed/Thu 11am–5pm",
+      "noteZh": "周二不对公众开放，本期剩余可去周三、周四。含潜在过敏原、气候危机、死亡与医学主题，请先判断孩子是否适应。",
+      "noteEn": "Closed to the public Tuesday; visit Wednesday or Thursday in the remaining edition. Contains potential allergens and climate crisis, death and medical themes; consider your child’s sensitivity.",
+      "timeShortZh": "周三、周四 11:00–17:00",
+      "timeShortEn": "Wed/Thu 11am–5pm",
       "showFullTime": true,
       "referenceZh": "Science Gallery Melbourne",
       "referenceEn": "Science Gallery Melbourne",
       "copyReview": {
-        "checkedAt": "2026-11-27",
+        "checkedAt": "2026-12-01",
         "url": "https://melbourne.sciencegallery.com/emergence-y",
-        "evidence": "27Nov exactEMERGENCE[Y] andVisit read6Jun-5Dec2026/Free/publicWed-Sat11-17/114GrattanParkville. Current27/28Nov+2/3Decvalid;SunMonTuepublicclosed,tertiaryexclusiveaccessnotpublic. Verticalfarm/coralsoundscape/fungalfashion andallergens/climate/death/medicalwarningverified. No tasting/ageguarantees orbookinginventoryinvented."
+        "evidence": "1Dec exactEMERGENCEandVisit reread6Jun-5Dec2026/free/publicWedSat11-17/114GrattanParkville.2/3Decvalid;TueexclusiveTertiarynotpublic;allergens/climate/death/medicalwarningkept. Verticalfarm/coralsound/fungalfashionverified,no tasting/ageguarantee/currentcancellation."
+      }
+    },
+    "https://www.myer.com.au/mychristmas/christmas-windows.html": {
+      "kind": "exhibition",
+      "dateZh": "持续展出",
+      "dateEn": "ON NOW",
+      "dates": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "dateReview": {
+        "checkedAt": "2026-12-01",
+        "url": "https://www.myer.com.au/mychristmas/christmas-windows.html",
+        "evidence": "1Dec actualMyer2026ToyStory6windows7Nov2026-5Jan2027/314-336Bourke;freshCityMelbdated1/2/3Dec10-20/free/nobooking. CityLevel3mislocationcorrectedbyactualstreetwindows;actualBasementPlayZoneMonFri10-15separate. PriorMorekeypromotedunchanged;no currentclosure."
+      },
+      "introZh": "跟着Woody、Buzz看六扇圣诞动画橱窗，和孩子找隐藏彩蛋，猜猜故事的下一幕。",
+      "introEn": "Follow Woody and Buzz through six animated windows, spotting hidden details and guessing the next scene together.",
+      "noteZh": "从Bourke Street临街橱窗观看，不是3楼。地下Play Zone周中10:00–15:00开放，与橱窗时段不同。",
+      "noteEn": "View the street windows on Bourke Street, not Level 3. The Basement Play Zone opens 10am–3pm on weekdays, separately from window hours.",
+      "timeShortZh": "周二至周四 10:00–20:00",
+      "timeShortEn": "Tue–Thu 10am–8pm",
+      "showFullTime": false,
+      "referenceZh": "Myer · City of Melbourne",
+      "referenceEn": "Myer · City of Melbourne",
+      "copyReview": {
+        "checkedAt": "2026-12-01",
+        "url": "https://www.myer.com.au/mychristmas/christmas-windows.html",
+        "evidence": "1Dec actualMyer2026ToyStory6windows7Nov2026-5Jan2027/314-336Bourke;freshCityMelbdated1/2/3Dec10-20/free/nobooking. CityLevel3mislocationcorrectedbyactualstreetwindows;actualBasementPlayZoneMonFri10-15separate. PriorMorekeypromotedunchanged;no currentclosure."
+      }
+    },
+    "https://whatson.melbourne.vic.gov.au/things-to-do/christmas-square": {
+      "kind": "event",
+      "dateZh": "持续开放",
+      "dateEn": "ON NOW",
+      "dates": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "dateReview": {
+        "checkedAt": "2026-12-01",
+        "url": "https://whatson.melbourne.vic.gov.au/things-to-do/christmas-square",
+        "evidence": "1Dec exactChristmasSquaredated1/2/3Decall-day/free/nobooking/FedSquare17.5mtree/glowingbellswings/lightandsoundshows. All-daynot24hlightclaim/noinventedshowtime. Old28Novexceptionnotappliedtoremainingdays. PriorMorestablekeypromotedunchanged;no currentcancellation."
+      },
+      "introZh": "和孩子在大圣诞树下找闪亮细节、玩发光铃铛秋千，等夜色中灯光与音乐一起亮起。",
+      "introEn": "Explore the giant Christmas tree and glowing bell swings together, enjoying the festive square as lights and music come alive.",
+      "noteZh": "全天列的是广场可到访时间，不表示灯光秀全天进行；出发前查当日灯光场次与天气。",
+      "noteEn": "The all-day listing describes access to the square, not continuous light shows. Check the day’s show times and weather before leaving.",
+      "timeShortZh": "周二至周四 · 灯光时刻另查",
+      "timeShortEn": "Tue–Thu · Check light-show times",
+      "showFullTime": true,
+      "referenceZh": "City of Melbourne · Fed Square",
+      "referenceEn": "City of Melbourne · Fed Square",
+      "copyReview": {
+        "checkedAt": "2026-12-01",
+        "url": "https://whatson.melbourne.vic.gov.au/things-to-do/christmas-square",
+        "evidence": "1Dec exactChristmasSquaredated1/2/3Decall-day/free/nobooking/FedSquare17.5mtree/glowingbellswings/lightandsoundshows. All-daynot24hlightclaim/noinventedshowtime. Old28Novexceptionnotappliedtoremainingdays. PriorMorestablekeypromotedunchanged;no currentcancellation."
+      }
+    },
+    "https://whatson.melbourne.vic.gov.au/things-to-do/fitzroy-gardens-outdoor-adventure": {
+      "kind": "event",
+      "dateZh": "持续体验",
+      "dateEn": "ON NOW",
+      "dates": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "dateReview": {
+        "checkedAt": "2026-12-01",
+        "url": "https://whatson.melbourne.vic.gov.au/things-to-do/fitzroy-gardens-outdoor-adventure",
+        "evidence": "1Dec exactCityMelbFitzroyAdventure currentdated1/2/3Dec10-16/VisitorCentreWellingtonParade/free/nobooking/12questionsmap/primaryschoolwithadultassistance/bringpen. NotyoungerSeekFindonly/notCooksCottagepaidentry;ChristmasDayclosureoutsidecurrentdays. No currentclosure/weathercancellationstated."
+      },
+      "introZh": "从游客中心拿地图，和孩子沿花园找十二道线索，观察树木、建筑和自然中的小细节。",
+      "introEn": "Collect a map and follow twelve garden clues together, noticing trees, landmarks and small details in nature.",
+      "familyFitZh": "主要面向小学年龄，须成人协助；请自带笔或马克笔",
+      "familyFitEn": "Designed for primary school-aged children with adult assistance; bring a pen or marker",
+      "noteZh": "先到Wellington Parade的游客中心取地图；10:00–16:00是取图及活动时段，不是整座花园的开放时间。",
+      "noteEn": "Start at the Visitor Centre on Wellington Parade. The 10am–4pm hours are for map collection and the activity, not the whole garden.",
+      "timeShortZh": "周二至周四 10:00–16:00",
+      "timeShortEn": "Tue–Thu 10am–4pm",
+      "showFullTime": false,
+      "referenceZh": "City of Melbourne",
+      "referenceEn": "City of Melbourne",
+      "copyReview": {
+        "checkedAt": "2026-12-01",
+        "url": "https://whatson.melbourne.vic.gov.au/things-to-do/fitzroy-gardens-outdoor-adventure",
+        "evidence": "1Dec exactCityMelbFitzroyAdventure currentdated1/2/3Dec10-16/VisitorCentreWellingtonParade/free/nobooking/12questionsmap/primaryschoolwithadultassistance/bringpen. NotyoungerSeekFindonly/notCooksCottagepaidentry;ChristmasDayclosureoutsidecurrentdays. No currentclosure/weathercancellationstated."
       }
     }
   }
